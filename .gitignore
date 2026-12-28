@@ -1,0 +1,36 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime data and generated media (keep folder placeholders only)
+storage/projects/*
+storage/assets/*
+storage/renders/*
+storage/tmp/*
+!storage/projects/.gitkeep
+!storage/assets/.gitkeep
+!storage/renders/.gitkeep
+!storage/tmp/.gitkeep
+
+# Logs
+*.log
